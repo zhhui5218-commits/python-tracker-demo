@@ -65,7 +65,7 @@ def main() -> None:
             print("已退出。")
             break
         else:
-            print("请输入 1、2 或 3 test")
+            print("请输入 1、2 或 3 test2")
 
 
 if __name__ == "__main__":
