@@ -48,7 +48,7 @@ def show_summary() -> None:
 def main() -> None:
     print(f"当前 Python 路径: {sys.executable}")
     while True:
-        print("\n1. 添加记录  2. 查看汇总  3. 退出")
+        print("\n1. 添加记录  2. 查看汇总  3. 退出。")
         choice = input("请选择操作 (1/2/3): ").strip()
         if choice == "1":
             category = input("类别（如 编码 / 运动 / 阅读）: ").strip() or "通用"
